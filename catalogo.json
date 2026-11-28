@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "actualizado": "2026-11-26",
+ "actualizado": "2026-11-28",
  "fuente": "Cámara de Diputados del H. Congreso de la Unión — Leyes Federales Vigentes",
  "aviso": "Textos de consulta. El único texto con validez oficial es el publicado en el Diario Oficial de la Federación.",
  "ambitos": [
@@ -4492,18 +4492,47 @@
    "titulo": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026",
    "ambito": "Federal",
    "categoria": "Otros ordenamientos",
-   "fecha": "2025-11-21",
+   "fecha": "2026-11-27",
    "tipoFecha": "publicacion",
-   "version": "20251121",
+   "version": "20261127",
    "archivo": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2026.epub",
-   "bytes": 1581258,
-   "sha256": "bf902a7f9651c88215118a13bf939b87c40b15015c1bb59cccb565a4d6f0341f",
+   "bytes": 1604394,
+   "sha256": "0de0987d63d23f206d2542273eb4f8708aa8e90ed074e8e24fabc77e4864a0d4",
    "articulos": 39,
-   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf"
+   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
+   "abrogaEl": "2027-01-01"
+  },
+  {
+   "id": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2027",
+   "titulo": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+   "ambito": "Federal",
+   "categoria": "Otros ordenamientos",
+   "fecha": "2026-11-27",
+   "tipoFecha": "publicacion",
+   "version": "20261127",
+   "archivo": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2027.epub",
+   "bytes": 2002284,
+   "sha256": "e50bfbd83d248f2e80f21aed03b15177735209e3361ac86c3edc8aa646044b4d",
+   "articulos": 41,
+   "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2027.pdf"
   }
  ],
  "_fuentes": true,
  "novedades": [
+  {
+   "detectado": "2026-11-28",
+   "id": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2027",
+   "titulo": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2027",
+   "tipo": "nueva",
+   "fecha": "2026-11-27"
+  },
+  {
+   "detectado": "2026-11-28",
+   "id": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2026",
+   "titulo": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026",
+   "tipo": "reforma",
+   "fecha": "2026-11-27"
+  },
   {
    "detectado": "2026-11-26",
    "id": "federal/ley-federal-de-cinematografia",
