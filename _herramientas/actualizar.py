@@ -112,6 +112,75 @@ def parecido(titulo_cat, nombre_pag):
     return len(partes[0])
 
 
+def articulos_epub(ruta):
+    """{id: (numero, texto)} de los artículos de un EPUB de Persy (sin notas de reforma ni transitorios)."""
+    import zipfile
+    arts, orden, trans = {}, [], 0
+    try:
+        z = zipfile.ZipFile(ruta)
+    except Exception:
+        return arts, orden, trans
+    nombres = {}
+    try:
+        for a in json.loads(z.read('OEBPS/indice.json').decode('utf-8'))['articulos']:
+            nombres[a['href'].split('#')[1]] = a['n']
+    except Exception:
+        pass
+    secciones = sorted(n for n in z.namelist() if re.match(r'OEBPS/s\d+\.xhtml$', n))
+    actual = None
+    for sec in secciones:
+        for linea in z.read(sec).decode('utf-8').split('\n'):
+            m = re.match(r'<(p|h\d|div)\b([^>]*)>', linea)
+            if not m:
+                continue
+            attrs = m.group(2)
+            idm = re.search(r'id="([^"]+)"', attrs)
+            clase = re.search(r'class="([^"]+)"', attrs)
+            clase = clase.group(1) if clase else ''
+            if m.group(1).startswith('h'):
+                actual = None
+                continue
+            if idm and re.match(r't\d+-art-', idm.group(1)):
+                trans += 1; actual = None
+                continue
+            if idm and idm.group(1).startswith('art-') and clase == 'art':
+                actual = idm.group(1); orden.append(actual)
+                arts[actual] = [nombres.get(actual, actual[4:]), []]
+            if actual and clase != 'nota':
+                t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', linea))).strip()
+                if t:
+                    arts[actual][1].append(t)
+    return {k: (v[0], '\n'.join(v[1])) for k, v in arts.items()}, orden, trans
+
+
+def comparar(ruta_vieja, ruta_nueva):
+    """Qué artículos cambiaron entre dos versiones de una ley."""
+    viejo, _, tv = articulos_epub(ruta_vieja)
+    nuevo, orden, tn = articulos_epub(ruta_nueva)
+    if not viejo or not nuevo:
+        return None
+    cambios = []
+    for k in orden:
+        n, txt = nuevo[k]
+        if k not in viejo:
+            cambios.append({'id': k, 'n': n, 'tipo': 'adicionado', 'antes': '', 'despues': txt})
+        elif re.sub(r'\W+', '', viejo[k][1]) != re.sub(r'\W+', '', txt):
+            derog = re.search(r'(?i)^Art[íi]culo[^\n]{0,40}?\(?\s*Se deroga', txt) and len(txt) < 120
+            cambios.append({'id': k, 'n': n, 'tipo': 'derogado' if derog else 'reformado', 'antes': viejo[k][1], 'despues': txt})
+    for k, (n, txt) in viejo.items():
+        if k not in nuevo:
+            cambios.append({'id': k, 'n': n, 'tipo': 'eliminado', 'antes': txt, 'despues': ''})
+    resumen = {t: sum(1 for c in cambios if c['tipo'] == t) for t in ('reformado', 'adicionado', 'derogado', 'eliminado')}
+    resumen = {k: v for k, v in resumen.items() if v}
+    if tn > tv:
+        resumen['transitorios'] = tn - tv
+    if len(cambios) > 250:               # reforma integral: solo la lista, sin textos
+        for c in cambios:
+            c['antes'] = c['antes'][:300]; c['despues'] = c['despues'][:300]
+    resumen['arts'] = [c['n'] for c in cambios[:12]]
+    return {'resumen': resumen, 'cambios': cambios}
+
+
 def categoria(t):
     for pref, cat in [('Constitución', 'Constitución'), ('Código', 'Códigos'), ('Ley General', 'Leyes Generales'),
                       ('Ley Nacional', 'Leyes Nacionales'), ('Ley Federal', 'Leyes Federales'),
@@ -262,7 +331,17 @@ def main():
                     raise RuntimeError(f'la conversión encontró {na} artículos y antes había {l["articulos"]}')
                 epub = open(ruta_epub, 'rb').read()
             os.makedirs(os.path.join(RAIZ, os.path.dirname(l['archivo'])), exist_ok=True)
-            open(os.path.join(RAIZ, l['archivo']), 'wb').write(epub)
+            ruta_final = os.path.join(RAIZ, l['archivo'])
+            dif = None
+            if os.path.exists(ruta_final) and not l.get('nueva'):
+                with tempfile.NamedTemporaryFile(suffix='.epub', delete=False) as tmpn:
+                    tmpn.write(epub)
+                try:
+                    dif = comparar(ruta_final, tmpn.name)
+                except Exception as e:
+                    print('   (no se pudo comparar:', e, ')')
+                os.unlink(tmpn.name)
+            open(ruta_final, 'wb').write(epub)
             fecha = f['fecha']
             m = re.match(r'(\d{2})-(\d{2})-(\d{4})', data['reforma'] or '')
             if m:
@@ -274,7 +353,14 @@ def main():
                 cat['leyes'].append(l)
                 novedades.insert(0, {'detectado': hoy, 'id': l['id'], 'titulo': l['titulo'], 'tipo': 'nueva', 'fecha': fecha})
             else:
-                novedades.insert(0, {'detectado': hoy, 'id': l['id'], 'titulo': l['titulo'], 'tipo': 'reforma', 'fecha': fecha})
+                nov = {'detectado': hoy, 'id': l['id'], 'titulo': l['titulo'], 'tipo': 'reforma', 'fecha': fecha}
+                if dif and dif['cambios']:
+                    ruta_c = f"cambios/{l['id'].split('/')[-1]}-{fecha}.json"
+                    os.makedirs(os.path.join(RAIZ, 'cambios'), exist_ok=True)
+                    json.dump({'id': l['id'], 'titulo': l['titulo'], 'fecha': fecha, 'cambios': dif['cambios']},
+                              open(os.path.join(RAIZ, ruta_c), 'w', encoding='utf-8'), ensure_ascii=False)
+                    nov['cambios'] = ruta_c; nov['resumen'] = dif['resumen']
+                novedades.insert(0, nov)
             print('  ✓', l['titulo'], fecha, na, 'artículos')
         except Exception as e:
             fallas.append(f"{l['titulo']}: {e}")
