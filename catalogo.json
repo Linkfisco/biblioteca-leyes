@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "actualizado": "2026-11-28",
+ "actualizado": "2026-12-19",
  "fuente": "Cámara de Diputados del H. Congreso de la Unión — Leyes Federales Vigentes",
  "aviso": "Textos de consulta. El único texto con validez oficial es el publicado en el Diario Oficial de la Federación.",
  "ambitos": [
@@ -1594,12 +1594,12 @@
    "titulo": "Ley Federal del Derecho de Autor",
    "ambito": "Federal",
    "categoria": "Leyes Federales",
-   "fecha": "2026-05-14",
+   "fecha": "2026-12-18",
    "tipoFecha": "ultima_reforma",
-   "version": "20260514",
+   "version": "20261218",
    "archivo": "federal/ley-federal-del-derecho-de-autor.epub",
    "bytes": 72836,
-   "sha256": "70d435a398ddb79c9fc12b4e69158ba1d3197fa58e2b60bc6fd041e35fabeb5b",
+   "sha256": "ffdfae4070dcdb1eb950f73213fc638dbb91e93f7368f0d85a0ee1616cd4a750",
    "articulos": 258,
    "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf"
   },
@@ -4519,6 +4519,13 @@
  ],
  "_fuentes": true,
  "novedades": [
+  {
+   "detectado": "2026-12-19",
+   "id": "federal/ley-federal-del-derecho-de-autor",
+   "titulo": "Ley Federal del Derecho de Autor",
+   "tipo": "reforma",
+   "fecha": "2026-12-18"
+  },
   {
    "detectado": "2026-11-28",
    "id": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2027",
