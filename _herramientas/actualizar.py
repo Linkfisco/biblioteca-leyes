@@ -386,5 +386,114 @@ def main():
         print('Hubo fallas; revisa FALLAS.txt')
 
 
+# ---------------------------------------------------------------------------
+# Aviso rápido del DOF: decretos publicados que la Cámara aún no incorpora
+# ---------------------------------------------------------------------------
+DIAS_DOF = 45
+SIDOF = ('https://sidof.segob.gob.mx/dof/sidof/notas/', 'https://sidofqa.segob.gob.mx/dof/sidof/notas/')
+RE_EXPIDE = re.compile(r'se expiden?\s+(?:la|el)\s+((?:Ley|C[oó]digo)\b[^,;.]*?)(?=,|;|\.|\s+y\s+se\b|\s+y\s+(?:la|el)\s|$)', re.I)
+
+
+def notas_dof(fecha):
+    """Notas del DOF de un día (fecha: date) desde la API pública del SIDOF."""
+    f = fecha.strftime('%d-%m-%Y')
+    for base in SIDOF:
+        try:
+            j = json.loads(bajar(base + f).decode('utf-8'))
+            if j.get('messageCode') != 200:
+                continue
+            todas = []
+            for k in ('NotasMatutinas', 'NotasVespertinas', 'NotasExtraordinarias'):
+                todas += j.get(k) or []
+            return todas
+        except Exception as e:
+            ultimo = e
+    return None
+
+
+def leyes_en(titulo, cat):
+    """Leyes del catálogo que menciona el título de un decreto (sin confundir una ley con otra de nombre más largo)."""
+    t = titulo; tn = norm(t); hallados = []
+    for l in cat['leyes']:
+        n = norm(l['titulo'])
+        if len(n) < 12:
+            continue
+        for m in re.finditer(r'(?<![a-z0-9])' + re.escape(n) + r'(?![a-z0-9])', tn):
+            resto = tn[m.end():].split(' ')
+            sig = resto[1] if len(resto) > 1 and resto[0] == '' else (resto[0] if resto else '')
+            # si la siguiente palabra del título original va en mayúscula, es otra ley con nombre más largo
+            orig = re.search(re.escape(l['titulo'].split()[-1]) + r'\s+(\S+)', t, re.I)
+            if orig and orig.group(1)[:1].isupper() and orig.group(1).lower() not in ('y', 'en', 'para', 'de', 'del'):
+                continue
+            hallados.append(l); break
+    # quedarse solo con las coincidencias más largas (ej. "Ley General de Salud" dentro de otra más larga)
+    hallados.sort(key=lambda l: -len(l['titulo']))
+    final = []
+    for l in hallados:
+        if not any(norm(l['titulo']) in norm(x['titulo']) for x in final):
+            final.append(l)
+    return final
+
+
+def guardar_dof():
+    ruta_cat = os.path.join(RAIZ, 'catalogo.json')
+    ruta = os.path.join(RAIZ, 'dof.json')
+    try:
+        cat = json.load(open(ruta_cat, encoding='utf-8'))
+    except Exception as e:
+        print('DOF: no pude leer el catálogo', e); return
+    previo = {}
+    if os.path.exists(ruta):
+        try: previo = json.load(open(ruta, encoding='utf-8'))
+        except Exception: previo = {}
+    vistos = dict(previo.get('_dias', {}))   # fecha -> lista de decretos ya leídos (para no pedir 45 días cada vez)
+    hoy = datetime.date.today(); fallos = 0
+    for d in range(DIAS_DOF):
+        f = hoy - datetime.timedelta(days=d); k = f.isoformat()
+        if k in vistos and d > 2:
+            continue
+        notas = notas_dof(f)
+        if notas is None:
+            fallos += 1; continue
+        dec = []
+        for n in notas:
+            ti = (n.get('titulo') or '').strip()
+            if not re.match(r'decreto\b', ti, re.I) or not re.search(r'\b(ley|c[oó]digo)\b', ti, re.I):
+                continue
+            dec.append({'titulo': ti, 'url': f"https://www.dof.gob.mx/nota_detalle.php?codigo={n.get('codNota')}&fecha={f.strftime('%d/%m/%Y')}"})
+        vistos[k] = dec
+    limite = (hoy - datetime.timedelta(days=DIAS_DOF)).isoformat()
+    vistos = {k: v for k, v in vistos.items() if k >= limite}
+    titulos_cat = {norm(l['titulo']) for l in cat['leyes']}
+    avisos = []
+    for k in sorted(vistos, reverse=True):
+        for dc in vistos[k]:
+            for l in leyes_en(dc['titulo'], cat):
+                if (l.get('fecha') or '') < k:   # la Cámara todavía no sube el texto con esta reforma
+                    abrog = re.search(r'abrogan?\s+(?:la|el)\s+' + re.escape(norm(l['titulo'])), norm(dc['titulo']))
+                    avisos.append({'fecha': k, 'id': l['id'], 'titulo': l['titulo'], 'tipo': 'abrogacion' if abrog else 'reforma',
+                                   'decreto': dc['titulo'], 'url': dc['url']})
+            for m in RE_EXPIDE.finditer(dc['titulo']):
+                nom = m.group(1).strip()
+                if norm(nom) not in titulos_cat:
+                    avisos.append({'fecha': k, 'id': None, 'titulo': nom, 'tipo': 'nueva', 'decreto': dc['titulo'], 'url': dc['url']})
+    vistos_id = set(); unicos = []
+    for a in avisos:
+        clave = (a['id'] or norm(a['titulo']), a['fecha'])
+        if clave not in vistos_id:
+            vistos_id.add(clave); unicos.append(a)
+    datos = {'actualizado': hoy.isoformat(), 'avisos': unicos[:60], '_dias': vistos}
+    if fallos == DIAS_DOF and previo:
+        print('DOF: no respondió; dejo el archivo anterior'); return
+    if {k: v for k, v in previo.items() if k != 'actualizado'} == {k: v for k, v in datos.items() if k != 'actualizado'}:
+        print('DOF: sin avisos nuevos'); return
+    json.dump(datos, open(ruta, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'DOF: {len(unicos)} aviso(s) de decretos pendientes de incorporar')
+
+
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    finally:
+        if not SOLO_REVISAR:
+            guardar_dof()
