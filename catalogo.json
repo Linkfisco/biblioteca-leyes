@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "actualizado": "2026-12-19",
+ "actualizado": "2027-01-01",
  "fuente": "Cámara de Diputados del H. Congreso de la Unión — Leyes Federales Vigentes",
  "aviso": "Textos de consulta. El único texto con validez oficial es el publicado en el Diario Oficial de la Federación.",
  "ambitos": [
@@ -2959,7 +2959,7 @@
    "sha256": "f74047ef4691e688185432f868bb2d16a1a1483cf268b2f04413891e87ec1855",
    "articulos": 35,
    "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2026.pdf",
-   "abrogaEl": "2027-01-01"
+   "abrogada": true
   },
   {
    "id": "federal/ley-de-ingresos-de-la-federacion-para-el-ejercicio-fiscal-de-2027",
@@ -4500,7 +4500,7 @@
    "sha256": "0de0987d63d23f206d2542273eb4f8708aa8e90ed074e8e24fabc77e4864a0d4",
    "articulos": 39,
    "fuente": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
-   "abrogaEl": "2027-01-01"
+   "abrogada": true
   },
   {
    "id": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2027",
@@ -4519,6 +4519,18 @@
  ],
  "_fuentes": true,
  "novedades": [
+  {
+   "detectado": "2027-01-01",
+   "id": "federal/presupuesto-de-egresos-de-la-federacion-para-el-ejercicio-fiscal-2026",
+   "titulo": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026",
+   "tipo": "abrogada"
+  },
+  {
+   "detectado": "2027-01-01",
+   "id": "federal/ley-de-ingresos-de-la-federacion-para-el-ejercicio-fiscal-de-2026",
+   "titulo": "Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2026",
+   "tipo": "abrogada"
+  },
   {
    "detectado": "2026-12-19",
    "id": "federal/ley-federal-del-derecho-de-autor",

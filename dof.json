@@ -1,0 +1,318 @@
+{
+ "actualizado": "2027-01-01",
+ "avisos": [
+  {
+   "fecha": "2026-12-30",
+   "id": null,
+   "titulo": "Ley de la Universidad de Defensa Nacional",
+   "tipo": "nueva",
+   "decreto": "Decreto por el que se expide la Ley de la Universidad de Defensa Nacional.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809896&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-de-ascensos-y-recompensas-del-ejercito-fuerza-aerea-y-guardia-nacional",
+   "titulo": "Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se adicionan un cuarto y quinto párrafos al artículo 60 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809897&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-general-de-vida-silvestre",
+   "titulo": "Ley General de Vida Silvestre",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley General de Vida Silvestre, en materia de reproducción, repoblación, reintroducción y traslocación de vida silvestre en áreas naturales protegidas participativas.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809898&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-organica-de-la-administracion-publica-federal",
+   "titulo": "Ley Orgánica de la Administración Pública Federal",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y se adicionan diversas disposiciones a la Ley General de Desarrollo Forestal Sustentable.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809899&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-general-de-desarrollo-forestal-sustentable",
+   "titulo": "Ley General de Desarrollo Forestal Sustentable",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y se adicionan diversas disposiciones a la Ley General de Desarrollo Forestal Sustentable.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809899&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-general-del-equilibrio-ecologico-y-la-proteccion-al-ambiente",
+   "titulo": "Ley General del Equilibrio Ecológico y la Protección al Ambiente",
+   "tipo": "abrogacion",
+   "decreto": "Decreto por el que se expide la Ley General de Protección Ecológica y Justicia Ambiental, y se abroga la Ley General del Equilibrio Ecológico y la Protección al Ambiente.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809900&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": null,
+   "titulo": "Ley General de Protección Ecológica y Justicia Ambiental",
+   "tipo": "nueva",
+   "decreto": "Decreto por el que se expide la Ley General de Protección Ecológica y Justicia Ambiental, y se abroga la Ley General del Equilibrio Ecológico y la Protección al Ambiente.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809900&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-de-organizaciones-ganaderas",
+   "titulo": "Ley de Organizaciones Ganaderas",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Organizaciones Ganaderas.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809901&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-general-de-educacion",
+   "titulo": "Ley General de Educación",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforma la fracción XVI del artículo 30 de la Ley General de Educación, en materia de educación ambiental.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809902&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/ley-federal-sobre-monumentos-y-zonas-arqueologicos-artisticos-e-historicos",
+   "titulo": "Ley Federal Sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809903&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-30",
+   "id": "federal/codigo-nacional-de-procedimientos-penales",
+   "titulo": "Código Nacional de Procedimientos Penales",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman y adicionan diversas disposiciones del Código Nacional de Procedimientos Penales, en materia de protección procesal a víctimas de violencia sexual y violencia de género.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809904&fecha=30/12/2026"
+  },
+  {
+   "fecha": "2026-12-23",
+   "id": "federal/ley-de-proteccion-y-defensa-al-usuario-de-servicios-financieros",
+   "titulo": "Ley de Protección y Defensa al Usuario de Servicios Financieros",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026"
+  },
+  {
+   "fecha": "2026-12-23",
+   "id": "federal/ley-de-instituciones-de-seguros-y-de-fianzas",
+   "titulo": "Ley de Instituciones de Seguros y de Fianzas",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026"
+  },
+  {
+   "fecha": "2026-12-23",
+   "id": "federal/ley-federal-de-proteccion-al-consumidor",
+   "titulo": "Ley Federal de Protección al Consumidor",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026"
+  },
+  {
+   "fecha": "2026-12-23",
+   "id": "federal/ley-sobre-el-contrato-de-seguro",
+   "titulo": "Ley Sobre el Contrato de Seguro",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026"
+  },
+  {
+   "fecha": "2026-12-23",
+   "id": "federal/ley-general-de-salud",
+   "titulo": "Ley General de Salud",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": "federal/ley-general-de-salud",
+   "titulo": "Ley General de Salud",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808618&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": null,
+   "titulo": "Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar",
+   "tipo": "nueva",
+   "decreto": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808618&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": "federal/ley-general-del-equilibrio-ecologico-y-la-proteccion-al-ambiente",
+   "titulo": "Ley General del Equilibrio Ecológico y la Protección al Ambiente",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": "federal/ley-federal-de-cine-y-el-audiovisual",
+   "titulo": "Ley Federal de Cine y el Audiovisual",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": "federal/ley-general-de-proteccion-civil",
+   "titulo": "Ley General de Protección Civil",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": "federal/ley-general-de-vida-silvestre",
+   "titulo": "Ley General de Vida Silvestre",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": "federal/ley-federal-de-sanidad-animal",
+   "titulo": "Ley Federal de Sanidad Animal",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-12-22",
+   "id": null,
+   "titulo": "Ley General en materia de Bienestar",
+   "tipo": "nueva",
+   "decreto": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+  },
+  {
+   "fecha": "2026-11-20",
+   "id": "federal/ley-federal-de-armas-de-fuego-y-explosivos",
+   "titulo": "Ley Federal de Armas de Fuego y Explosivos",
+   "tipo": "reforma",
+   "decreto": "Decreto por el que se expide el Reglamento de la Ley Federal de Armas de Fuego y Explosivos.",
+   "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5804497&fecha=20/11/2026"
+  }
+ ],
+ "_dias": {
+  "2027-01-01": [],
+  "2026-12-31": [],
+  "2026-12-30": [
+   {
+    "titulo": "Decreto por el que se expide la Ley de la Universidad de Defensa Nacional.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809896&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se adicionan un cuarto y quinto párrafos al artículo 60 de la Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Nacional.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809897&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley General de Vida Silvestre, en materia de reproducción, repoblación, reintroducción y traslocación de vida silvestre en áreas naturales protegidas participativas.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809898&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se reforman diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y se adicionan diversas disposiciones a la Ley General de Desarrollo Forestal Sustentable.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809899&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se expide la Ley General de Protección Ecológica y Justicia Ambiental, y se abroga la Ley General del Equilibrio Ecológico y la Protección al Ambiente.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809900&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Organizaciones Ganaderas.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809901&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se reforma la fracción XVI del artículo 30 de la Ley General de Educación, en materia de educación ambiental.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809902&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809903&fecha=30/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se reforman y adicionan diversas disposiciones del Código Nacional de Procedimientos Penales, en materia de protección procesal a víctimas de violencia sexual y violencia de género.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5809904&fecha=30/12/2026"
+   }
+  ],
+  "2026-12-29": [],
+  "2026-12-28": [],
+  "2026-12-27": [],
+  "2026-12-26": [],
+  "2026-12-25": [],
+  "2026-12-24": [],
+  "2026-12-23": [
+   {
+    "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor; la Ley sobre el Contrato de Seguro; la Ley de Instituciones de Seguros y de Fianzas; la Ley de Protección y Defensa al Usuario de Servicios Financieros, y la Ley General de Salud.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808800&fecha=23/12/2026"
+   }
+  ],
+  "2026-12-22": [
+   {
+    "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y se expide la Ley de Servicios de Salud del Instituto Mexicano del Seguro Social para el Bienestar.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808618&fecha=22/12/2026"
+   },
+   {
+    "titulo": "Decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales y se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Sanidad Animal; de la Ley General de Vida Silvestre; de la Ley General del Equilibrio Ecológico y la Protección al Ambiente; de la Ley General de Protección Civil, y de la Ley Federal de Cine y el Audiovisual.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808619&fecha=22/12/2026"
+   }
+  ],
+  "2026-12-21": [],
+  "2026-12-20": [],
+  "2026-12-19": [],
+  "2026-12-18": [
+   {
+    "titulo": "Decreto por el que se reforma el artículo 114 Octies y se adicionan los artículos 114 Nonies y 232 Septies de la Ley Federal del Derecho de Autor, en materia de responsabilidad secundaria para proveedores de servicios de Internet.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5808217&fecha=18/12/2026"
+   }
+  ],
+  "2026-12-17": [],
+  "2026-12-16": [],
+  "2026-12-15": [],
+  "2026-12-14": [],
+  "2026-12-13": [],
+  "2026-12-12": [],
+  "2026-12-11": [],
+  "2026-12-10": [],
+  "2026-12-09": [],
+  "2026-12-08": [],
+  "2026-12-07": [],
+  "2026-12-06": [],
+  "2026-12-05": [],
+  "2026-12-04": [],
+  "2026-12-03": [],
+  "2026-12-02": [],
+  "2026-12-01": [],
+  "2026-11-30": [],
+  "2026-11-29": [],
+  "2026-11-28": [],
+  "2026-11-27": [],
+  "2026-11-26": [],
+  "2026-11-25": [],
+  "2026-11-24": [],
+  "2026-11-23": [],
+  "2026-11-22": [],
+  "2026-11-21": [],
+  "2026-11-20": [
+   {
+    "titulo": "Decreto por el que se expide el Reglamento de la Ley Federal de Armas de Fuego y Explosivos.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5804497&fecha=20/11/2026"
+   }
+  ],
+  "2026-11-19": [
+   {
+    "titulo": "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Inversión Extranjera.",
+    "url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5804310&fecha=19/11/2026"
+   }
+  ],
+  "2026-11-18": []
+ }
+}
